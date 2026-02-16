@@ -1,0 +1,22 @@
+signals:
+  inputs:
+    - name: "command_close"
+      description: "Close gripper jaws"
+      type: "boolean"
+      plc_address: "Q0.0"
+    - name: "command_open"
+      description: "Open gripper jaws"
+      type: "boolean"
+      plc_address: "Q0.1"
+  outputs:
+    - name: "part_gripped"
+      description: "Part detected between jaws"
+      type: "boolean"
+      plc_address: "I0.0"
+    - name: "jaws_open"
+      description: "Jaws fully open"
+      type: "boolean"
+      plc_address: "I0.1"
+timing:
+  response_time_ms: 15
+  max_jitter_ms: 3

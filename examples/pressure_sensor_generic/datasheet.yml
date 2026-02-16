@@ -1,0 +1,5 @@
+specifications:
+  measurement_range_bar: [0, 10]
+  accuracy_percent: 0.5
+  output_signal: "4-20 mA"
+  connection: "G1/4"

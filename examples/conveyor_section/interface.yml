@@ -1,0 +1,14 @@
+signals:
+  inputs:
+    - name: "motor_enable"
+      description: "Enable motor"
+      type: "boolean"
+      plc_address: "Q0.0"
+  outputs:
+    - name: "running"
+      description: "Motor running feedback"
+      type: "boolean"
+      plc_address: "I0.0"
+timing:
+  response_time_ms: 20
+  max_jitter_ms: 5

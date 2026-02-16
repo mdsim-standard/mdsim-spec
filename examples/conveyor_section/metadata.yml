@@ -1,0 +1,14 @@
+device:
+  name: "Conveyor Section"
+  manufacturer: "Generic"
+  model_number: "CONV-200"
+  version: "1.0.0"
+physical:
+  mass_kg: 50
+  dimensions_mm: [500, 200, 300]
+control:
+  plc_cycle_time_ms: 10
+  response_time_ms: 20
+physics:
+  drum_diameter_mm: 200
+  max_speed_m_s: 2.0

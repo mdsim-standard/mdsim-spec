@@ -1,0 +1,11 @@
+device:
+  name: "Limit Switch (Generic)"
+  manufacturer: "Generic"
+  model_number: "LS-001"
+  version: "1.0.0"
+physical:
+  mass_kg: 0.05
+  dimensions_mm: [20, 15, 30]
+control:
+  plc_cycle_time_ms: 10
+  response_time_ms: 2

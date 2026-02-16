@@ -1,0 +1,14 @@
+device:
+  name: "Schunk PGN-plus Gripper"
+  manufacturer: "Schunk"
+  model_number: "PGN-plus-80"
+  version: "1.0.0"
+physical:
+  mass_kg: 1.2
+  dimensions_mm: [80, 60, 40]
+control:
+  plc_cycle_time_ms: 10
+  response_time_ms: 15
+physics:
+  stroke_per_jaw_mm: 10
+  grip_force_n: 450

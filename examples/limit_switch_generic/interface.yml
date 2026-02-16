@@ -1,0 +1,10 @@
+signals:
+  inputs: []
+  outputs:
+    - name: "switch_active"
+      description: "Switch is activated (contact closed)"
+      type: "boolean"
+      plc_address: "I0.0"
+timing:
+  response_time_ms: 2
+  max_jitter_ms: 1

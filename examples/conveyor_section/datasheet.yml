@@ -1,0 +1,9 @@
+specifications:
+  belt_width_mm: 200
+  belt_length_mm: 500
+  drum_diameter_mm: 200
+  max_speed_m_s: 2.0
+  max_load_kg: 50
+performance:
+  startup_time_ms: 200
+  stop_time_ms: 150

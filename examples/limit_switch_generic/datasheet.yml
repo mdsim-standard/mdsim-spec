@@ -1,0 +1,5 @@
+specifications:
+  contact_type: "NO"
+  max_switching_frequency_hz: 100
+  ip_rating: "IP67"
+  operating_force_n: 2.5

@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<mujoco model="conveyor_section">
+  <compiler angle="radian" inertiafromgeom="true"/>
+  <option timestep="0.002"/>
+  <worldbody>
+    <body name="frame" pos="0 0 0">
+      <geom type="box" size="0.25 0.10 0.05" mass="40"/>
+      <body name="drum" pos="0 0 0.08">
+        <joint name="drum_hinge" type="hinge" axis="0 1 0" range="-1000 1000"/>
+        <geom type="cylinder" size="0.10 0.25" mass="10"/>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="drum_motor" joint="drum_hinge" ctrllimited="true" ctrlrange="-1 1"/>
+  </actuator>
+</mujoco>

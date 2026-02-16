@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<mujoco model="schunk_pgn_plus">
+  <compiler angle="radian" inertiafromgeom="true"/>
+  <option timestep="0.002"/>
+  <worldbody>
+    <body name="base" pos="0 0 0">
+      <geom type="box" size="0.04 0.03 0.02" mass="0.8"/>
+      <body name="jaw_left" pos="-0.02 0 0.02">
+        <joint name="jaw_left_slide" type="slide" axis="1 0 0" range="-0.01 0"/>
+        <geom type="box" size="0.005 0.02 0.015" mass="0.2"/>
+      </body>
+      <body name="jaw_right" pos="0.02 0 0.02">
+        <joint name="jaw_right_slide" type="slide" axis="1 0 0" range="0 0.01"/>
+        <geom type="box" size="0.005 0.02 0.015" mass="0.2"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

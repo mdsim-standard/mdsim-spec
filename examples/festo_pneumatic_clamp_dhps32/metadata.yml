@@ -1,0 +1,14 @@
+device:
+  name: "Pneumatic Clamp DHPS-32"
+  manufacturer: "Festo"
+  model_number: "DHPS-32"
+  version: "1.0.0"
+physical:
+  mass_kg: 2.5
+  dimensions_mm: [100, 50, 75]
+control:
+  plc_cycle_time_ms: 10
+  response_time_ms: 10
+physics:
+  stroke_mm: 50
+  peak_force_n: 500

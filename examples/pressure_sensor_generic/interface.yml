@@ -1,0 +1,14 @@
+signals:
+  inputs: []
+  outputs:
+    - name: "pressure_bar"
+      description: "Current pressure reading"
+      type: "float32"
+      plc_address: "IW0"
+    - name: "pressure_ok"
+      description: "Pressure within acceptable range"
+      type: "boolean"
+      plc_address: "I0.0"
+timing:
+  response_time_ms: 5
+  max_jitter_ms: 1

@@ -1,0 +1,8 @@
+specifications:
+  stroke_per_jaw_mm: 10
+  grip_force_n: 450
+  weight_kg: 1.2
+  ip_rating: "IP40"
+performance:
+  close_time_ms: 50
+  open_time_ms: 40

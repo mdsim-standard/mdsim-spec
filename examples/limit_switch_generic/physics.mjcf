@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<mujoco model="limit_switch_generic">
+  <compiler angle="radian" inertiafromgeom="true"/>
+  <option timestep="0.002"/>
+  <worldbody>
+    <body name="switch_body" pos="0 0 0">
+      <geom type="box" size="0.01 0.0075 0.015" mass="0.05"/>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,7 @@
+specifications:
+  pressure_range_bar: [4, 8]
+  stroke_mm: 50
+  peak_force_n: 500
+performance:
+  extend_time_ms: 80
+  retract_time_ms: 60

@@ -1,0 +1,22 @@
+signals:
+  inputs:
+    - name: "command_extend"
+      description: "Extend clamp"
+      type: "boolean"
+      plc_address: "Q0.0"
+    - name: "command_retract"
+      description: "Retract clamp"
+      type: "boolean"
+      plc_address: "Q0.1"
+  outputs:
+    - name: "limit_extended"
+      description: "Extended limit reached"
+      type: "boolean"
+      plc_address: "I0.0"
+    - name: "limit_retracted"
+      description: "Retracted limit reached"
+      type: "boolean"
+      plc_address: "I0.1"
+timing:
+  response_time_ms: 10
+  max_jitter_ms: 2
